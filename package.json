@@ -5,6 +5,8 @@
   "main": "index.js",
   "scripts": {
     "fund": "node funds/main.js",
+    "zq": "node funds/fund_zq.js",
+    "hldb": "node funds/fund_hldb.js",
     "dev": "vite",
     "sc": "node src/get_code.js",
     "cyb": "node src/cyb_get_history.js",

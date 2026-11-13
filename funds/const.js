@@ -1315,4 +1315,385 @@ exports.FUND_LIST = [
   },
 ]
 
+exports.ZQ_FUND_LIST = []
+
+exports.HLDB_FUND_LIST = [
+  {
+    url: 'http://fund.eastmoney.com/512890.html',
+    name: '红利低波ETF华泰柏瑞',
+  },
+  {
+    url: 'http://fund.eastmoney.com/515450.html',
+    name: '红利低波50ETF南方',
+  },
+  {
+    url: 'http://fund.eastmoney.com/007467.html',
+    name: '华泰柏瑞中证红利低波ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/515300.html',
+    name: '300红利低波ETF嘉实',
+  },
+  {
+    url: 'http://fund.eastmoney.com/012708.html',
+    name: '东方红中证红利低波动指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/007606.html',
+    name: '嘉实沪深300红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/020602.html',
+    name: '易方达中证红利低波动ETF联接发起式',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021457.html',
+    name: '易方达港股通红利低波ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159549.html',
+    name: '红利低波ETF天弘',
+  },
+  {
+    url: 'http://fund.eastmoney.com/016128.html',
+    name: '景顺长城中证红利低波动100ETF发起联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/020457.html',
+    name: '平安上证红利低波动指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/023613.html',
+    name: '中欧中证红利低波动指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021056.html',
+    name: '南方标普红利低波50ETF联接I',
+  },
+  {
+    url: 'http://fund.eastmoney.com/020156.html',
+    name: '交银中证红利低波动100指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159355.html',
+    name: '800红利低波ETF华宝',
+  },
+  {
+    url: 'http://fund.eastmoney.com/023410.html',
+    name: '天弘恒生红利低波指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022678.html',
+    name: '华泰柏瑞中证红利低波ETF联接I',
+  },
+  {
+    url: 'http://fund.eastmoney.com/027137.html',
+    name: '广发红利低波指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/025457.html',
+    name: '申万菱信中证A500红利低波动指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/019853.html',
+    name: '博时中证红利低波动100指数发起式',
+  },
+  {
+    url: 'http://fund.eastmoney.com/561680.html',
+    name: 'A500红利低波ETF平安',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159296.html',
+    name: 'A500红利低波ETF华宝',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021418.html',
+    name: '泰康红利低波ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024030.html',
+    name: '招商港股通红利低波ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/023321.html',
+    name: '华宝中证800红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/025388.html',
+    name: '万家中证800红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/515480.html',
+    name: '红利低波100ETF南方',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022343.html',
+    name: '长盛中证红利低波动100指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159083.html',
+    name: '红利低波100ETF嘉实',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024906.html',
+    name: '中加沪深300红利低波动指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/019912.html',
+    name: '华安中证红利低波动指数发起式',
+  },
+  {
+    url: 'http://fund.eastmoney.com/025937.html',
+    name: '华泰柏瑞恒生港股通红利低波动ETF发起式联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024872.html',
+    name: '农银中证红利低波动100指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024631.html',
+    name: '兴银中证红利低波动指数发起',
+  },
+  {
+    url: 'http://fund.eastmoney.com/025432.html',
+    name: '东方中证红利低波动100指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/560730.html',
+    name: '红利低波ETF国泰海通',
+  },
+  {
+    url: 'http://fund.eastmoney.com/028257.html',
+    name: '平安中证A500红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/027721.html',
+    name: '大成中证红利低波动100ETF发起式联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/028941.html',
+    name: '易方达中证A500红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/027528.html',
+    name: '汇添富标普中国A股大盘红利低波50指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/513790.html',
+    name: '港股红利低波ETF博时',
+  },
+  {
+    url: 'http://fund.eastmoney.com/027196.html',
+    name: '华夏港股通红利低波ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/028809.html',
+    name: '国寿安保中证A500红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/563690.html',
+    name: '红利低波ETF永赢',
+  },
+  {
+    url: 'http://fund.eastmoney.com/563510.html',
+    name: 'A500红利低波ETF易方达',
+  },
+  {
+    url: 'http://fund.eastmoney.com/008115.html',
+    name: '天弘中证红利低波动100联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/515100.html',
+    name: '红利低波100ETF景顺',
+  },
+  {
+    url: 'http://fund.eastmoney.com/008164.html',
+    name: '南方标普红利低波50ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/563020.html',
+    name: '红利低波ETF易方达',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159545.html',
+    name: '港股通红利低波ETF易方达',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159307.html',
+    name: '红利低波100ETF博时',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159547.html',
+    name: '红利低波ETF华夏',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159525.html',
+    name: '红利低波ETF富国',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021550.html',
+    name: '博时中证红利低波动100ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022951.html',
+    name: '华泰柏瑞中证红利低波ETF联接Y',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021482.html',
+    name: '华夏中证红利低波动ETF发起式联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/560150.html',
+    name: '红利低波ETF泰康',
+  },
+  {
+    url: 'http://fund.eastmoney.com/520890.html',
+    name: '港股通红利低波ETF华泰柏瑞',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021375.html',
+    name: '中欧中证红利低波动100指数发起',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021707.html',
+    name: '富国中证红利低波动ETF发起式联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022897.html',
+    name: '嘉实沪深300红利低波动ETF联接Y',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159220.html',
+    name: '港股通红利低波ETF华宝',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159118.html',
+    name: '港股通红利低波ETF华夏',
+  },
+  {
+    url: 'http://fund.eastmoney.com/560520.html',
+    name: '红利低波100ETF大成',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022098.html',
+    name: '长城中证红利低波100ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/020672.html',
+    name: '招商红利低波动100指数发起式',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022330.html',
+    name: '鑫元中证800红利低波动ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/158023.html',
+    name: '红利低波ETF万家',
+  },
+  {
+    url: 'http://fund.eastmoney.com/025201.html',
+    name: '景顺长城国证港股通红利低波动率ETF联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024611.html',
+    name: '平安上证红利低波动指数E',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021388.html',
+    name: '银河中证红利低波动100指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/561450.html',
+    name: '红利低波50ETF华泰柏瑞',
+  },
+  {
+    url: 'http://fund.eastmoney.com/560720.html',
+    name: '红利低波100ETF工银',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024220.html',
+    name: '汇安中证红利低波动100指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/158039.html',
+    name: '港股通红利低波ETF广发',
+  },
+  {
+    url: 'http://fund.eastmoney.com/029712.html',
+    name: '南方中证红利低波动100ETF发起联接',
+  },
+  {
+    url: 'http://fund.eastmoney.com/028876.html',
+    name: '东财中证红利低波指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/563590.html',
+    name: 'A500红利低波动ETF国寿',
+  },
+  {
+    url: 'http://fund.eastmoney.com/005561.html',
+    name: '创金合信中证红利低波动指数',
+  },
+  {
+    url: 'http://fund.eastmoney.com/520550.html',
+    name: '港股红利低波ETF招商',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159569.html',
+    name: '港股红利低波ETF景顺',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159228.html',
+    name: '红利低波ETF长城',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022980.html',
+    name: '天弘中证红利低波动100联接Y',
+  },
+  {
+    url: 'http://fund.eastmoney.com/025518.html',
+    name: '东方红中证东方红红利低波动指数D',
+  },
+  {
+    url: 'http://fund.eastmoney.com/022900.html',
+    name: '创金合信中证红利低波动指数Y',
+  },
+  {
+    url: 'http://fund.eastmoney.com/159117.html',
+    name: '港股通红利低波ETF鹏华',
+  },
+  {
+    url: 'http://fund.eastmoney.com/520610.html',
+    name: '港股红利低波ETF银华',
+  },
+  {
+    url: 'http://fund.eastmoney.com/021866.html',
+    name: '嘉实沪深300红利低波动ETF联接I',
+  },
+  {
+    url: 'http://fund.eastmoney.com/027261.html',
+    name: '易方达中证红利低波动ETF联接发起式Y',
+  },
+  {
+    url: 'http://fund.eastmoney.com/158076.html',
+    name: '红利低波ETF广发',
+  },
+  {
+    url: 'http://fund.eastmoney.com/562180.html',
+    name: 'A500红利低波ETF招商',
+  },
+  {
+    url: 'http://fund.eastmoney.com/024258.html',
+    name: '鑫元中证800红利低波动ETF联接I',
+  },
+  {
+    url: 'http://fund.eastmoney.com/512490.html',
+    name: '红利低波100ETF华安',
+  },
+  {
+    url: 'http://fund.eastmoney.com/563980.html',
+    name: '800红利低波ETF鑫元',
+  },
+]
+
 exports.CLOSE_TEXTS = ['限大额', '不开放购买', '已终止', '暂停申购', '认购期']
