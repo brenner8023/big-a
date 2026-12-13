@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "fund": "node funds/main.js",
+    "benefit": "node benefit/main.js",
     "zq": "node funds/fund_zq.js",
     "hldb": "node funds/fund_hldb.js",
     "dev": "vite",
